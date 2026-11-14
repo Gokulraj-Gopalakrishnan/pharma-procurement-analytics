@@ -24,7 +24,7 @@ The synthetic dataset covers 2024–2026 and contains 1,000 purchase order line 
 
 DASHBOARD SCREENSHOTS
 
-Procurement Overview : (A) Procurement Overview.png
+Procurement Overview 
 
 Supplier Performance
 
